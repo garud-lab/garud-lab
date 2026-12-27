@@ -25,7 +25,6 @@ Co-founded by **Chudasama Krishnadeepsinh S.** and **Vaghela Yagnadeepsinh C.**,
 ### Contact Us
 - **Website:** [garudlabs.online](https://garudlabs.online/)
 - **Email:** hello@garudlabs.online | internships@garudlabs.online
-- **Phone / WhatsApp:** +91 96871 80288 (Yagnadeepsinh) | +91 63535 79859 (Krishnadeepsinh)
 - **Address:** Chamunda Society, 5-A, near Press Quarter, Chitra, Bhavnagar, Gujarat 364004, India
 - **Hours:** Mon–Sat, 10:00 AM – 7:00 PM IST
 - **Social:** [LinkedIn](https://www.linkedin.com/company/garudlabs/) · [Instagram](https://www.instagram.com/garud.labs) · [X (@Garudlabs)](https://x.com/Garudlabs) · [Clutch](https://clutch.co/profile/garudlabs)
